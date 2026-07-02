@@ -1,4 +1,4 @@
-# LeadWear™ ECG Patch — Technical Specifications & Device Mockup
+# Serenity Patch — Technical Specifications & Device Mockup
 
 **Document ID:** LW-TECH-001  
 **Version:** 1.0  
@@ -9,7 +9,7 @@
 
 ## 1. Device Overview
 
-The LeadWear™ is a single-piece, wearable ECG monitoring patch that provides continuous Modified Lead II cardiac monitoring with built-in LTE-M cellular connectivity. The device transmits ECG data every 90 seconds directly over the mobile network without requiring a smartphone, Bluetooth gateway, or any external device.
+The Serenity Patch is a single-piece, wearable ECG monitoring patch that provides continuous Modified Lead II cardiac monitoring with built-in LTE-M cellular connectivity. The device transmits ECG data every 90 seconds directly over the mobile network without requiring a smartphone, Bluetooth gateway, or any external device.
 
 ---
 
@@ -117,7 +117,7 @@ The LeadWear™ is a single-piece, wearable ECG monitoring patch that provides c
          │    │   ╚═══╝     │    │
          │    │             │    │
          │    │  ┌────────────────┐
-         │    │  │  LeadWear™    ││
+         │    │  │  Serenity Patch    ││
          │    │  │  Patch Here   ││  ◄── Left pectoral area
          │    │  │  (Mod Lead II)││      (V1-V2 region)
          │    │  └────────────────┘

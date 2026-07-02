@@ -1,4 +1,4 @@
-# LeadWear™ ECG Patch — Investor Pitch Deck
+# Serenity Patch — Investor Pitch Deck
 
 **© 2026 Greg Massey. All rights reserved.**
 
@@ -6,7 +6,7 @@
 
 ## Slide 1: Title
 
-# LeadWear™
+# Serenity Patch
 ### The Next Generation in Continuous Cardiac Monitoring
 **Single-Piece | LTE-Connected | 45-Day Battery Life**
 
@@ -23,11 +23,11 @@
 
 ---
 
-## Slide 3: The Solution — LeadWear™
+## Slide 3: The Solution — Serenity Patch
 
 **A single-piece, flexible ECG patch with built-in cellular connectivity.**
 
-| Feature | LeadWear™ | Zio XT | Atens | Vivalink |
+| Feature | Serenity Patch | Zio XT | Atens | Vivalink |
 |---------|-----------|--------|-------|----------|
 | Form Factor | Single-piece patch | Single-piece patch | Multi-piece | Patch + gateway |
 | Connectivity | **LTE-M (built-in)** | None (store & forward) | BLE + phone | BLE + gateway |
@@ -43,7 +43,7 @@
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                    LeadWear™ Patch                       │
+│                    Serenity Patch                       │
 │                                                         │
 │  ┌─────────┐   ┌──────────┐   ┌──────────┐   ┌─────┐  │
 │  │ ECG     │──▶│ MCU +    │──▶│ LTE-M    │──▶│Cell │  │
@@ -87,7 +87,7 @@
 
 ## Slide 5: Monitoring Modes
 
-LeadWear™ supports **all major cardiac monitoring modalities** in a single device:
+Serenity Patch supports **all major cardiac monitoring modalities** in a single device:
 
 ### MCT (Mobile Cardiac Telemetry)
 - Real-time, continuous monitoring with immediate transmission
@@ -120,7 +120,7 @@ LeadWear™ supports **all major cardiac monitoring modalities** in a single dev
     ┌──────────────────────────────────────┐
     │                                      │
     │    ╔══════════════════════════╗       │
-    │    ║   LeadWear™            ║       │
+    │    ║   Serenity Patch            ║       │
     │    ║   ┌────┐  ┌────┐      ║       │
     │    ║   │LTE │  │MCU │      ║       │
     │    ║   │Chip│  │+Mem│      ║       │
@@ -160,7 +160,7 @@ LeadWear™ supports **all major cardiac monitoring modalities** in a single dev
 - **Atens**: Slim profile, flexible substrate
 - **Vivalink**: Real-time connectivity approach
 
-### LeadWear™ Differentiators:
+### Serenity Patch Differentiators:
 - Built-in LTE-M — no phone or gateway needed
 - 30-day continuous wear with hypoallergenic adhesive
 - 45-day total battery life (30 days with constant LTE transmission)
@@ -461,13 +461,13 @@ LeadWear™ supports **all major cardiac monitoring modalities** in a single dev
 | 99453–99458 | RPM (remote patient monitoring) | $120–$180/month |
 
 ### Key Advantage
-LeadWear™'s LTE connectivity qualifies for **MCT reimbursement** ($700–$1,100) — the highest-paying ambulatory ECG code — because it provides real-time transmission without a phone gateway.
+Serenity Patch's LTE connectivity qualifies for **MCT reimbursement** ($700–$1,100) — the highest-paying ambulatory ECG code — because it provides real-time transmission without a phone gateway.
 
 ---
 
 ## Slide 12: Competitive Advantage
 
-### Why LeadWear™ Wins
+### Why Serenity Patch Wins
 
 1. **No Phone Required** — Only patch with built-in LTE; eliminates patient compliance issues
 2. **45-Day Battery** — Longest battery life in class; supports full 30-day monitoring
@@ -576,7 +576,7 @@ LeadWear™'s LTE connectivity qualifies for **MCT reimbursement** ($700–$1,10
 
 ## Slide 18: Summary
 
-# LeadWear™
+# Serenity Patch
 
 | | |
 |---|---|
@@ -592,7 +592,7 @@ LeadWear™'s LTE connectivity qualifies for **MCT reimbursement** ($700–$1,10
 
 **Contact:**
 Greg Massey
-LeadWear™
+Serenity Patch
 
 **© 2026 Greg Massey. All rights reserved.**
 

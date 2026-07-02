@@ -1,4 +1,4 @@
-# LeadWear™ ECG Patch — Cost Analysis Report
+# Serenity Patch — Cost Analysis Report
 
 **Document ID:** LW-COST-001  
 **Version:** 1.0  
@@ -9,7 +9,7 @@
 
 ## 1. Executive Summary
 
-This document provides a detailed cost analysis comparing two design approaches for the LeadWear™ ECG patch:
+This document provides a detailed cost analysis comparing two design approaches for the Serenity Patch:
 
 - **Design A:** Fully disposable single-use device
 - **Design B:** Recyclable electronics core with disposable adhesive patch

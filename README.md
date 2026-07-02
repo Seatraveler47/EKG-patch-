@@ -1,12 +1,12 @@
-# LeadWear™ ECG Patch
+# Serenity Patch
 
 ## Project Overview
 
 **© 2026 Greg Massey. All rights reserved.**
 
-This repository contains the full design, build, pitch deck, and patent support documentation for the **LeadWear™ ECG Patch** — a medical-grade, wearable, single-piece flexible Modified Lead II ECG monitoring patch with built-in LTE-M cellular connectivity.
+This repository contains the full design, build, pitch deck, and patent support documentation for the **Serenity Patch** — a medical-grade, wearable, single-piece flexible Modified Lead II ECG monitoring patch with built-in LTE-M cellular connectivity.
 
-**LeadWear™ is the first single-piece ECG patch that transmits real-time cardiac data over the mobile network without requiring a smartphone, Bluetooth gateway, or any external device.**
+**Serenity Patch is the first single-piece ECG patch that transmits real-time cardiac data over the mobile network without requiring a smartphone, Bluetooth gateway, or any external device.**
 
 ---
 
@@ -63,7 +63,7 @@ This repository contains the full design, build, pitch deck, and patent support 
 
 ## Competitive Advantage
 
-| Feature | LeadWear™ | Zio XT | Atens | Vivalink |
+| Feature | Serenity Patch | Zio XT | Atens | Vivalink |
 |---------|-----------|--------|-------|----------|
 | Built-in Cellular (no phone) | ✅ | ❌ | ❌ | ❌ |
 | Battery Life | 45 days | 14 days | 7 days | 7 days |
