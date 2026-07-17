@@ -18,6 +18,7 @@ This repository contains the full design, build, pitch deck, and patent support 
 | [`LW-TECH-001_Technical_Specifications.md`](LW-TECH-001_Technical_Specifications.md) | Detailed technical specs, device mockup, firmware architecture |
 | [`Serenity_Patch_Technical_Specifications.pdf`](Serenity_Patch_Technical_Specifications.pdf) | PDF export of the complete technical specifications |
 | [`Serenity_Patch_Realistic_Mockup.png`](Serenity_Patch_Realistic_Mockup.png) | Realistic visual mockup of the Serenity Patch device |
+| [`Serenity_Patch_Ultra_Realistic_Mockup.png`](Serenity_Patch_Ultra_Realistic_Mockup.png) | Ultra-realistic visual mockup of the Serenity Patch device |
 | [`LW-COST-001_Cost_Analysis.md`](LW-COST-001_Cost_Analysis.md) | Cost analysis for Design A (disposable) and Design B (recyclable) |
 | `LW-DBD-001_Design_Build_Description.md` | Full technical design and build specification |
 | `LW-PAT-001_Patent_Support_Document.md` | Patent disclosure and support document |
